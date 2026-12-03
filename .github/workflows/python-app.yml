@@ -34,7 +34,7 @@ jobs:
 
       # 5. Construir la imagen
     - name: Build Docker image
-      run: docker build -t ghcr.io/Marlon1007/tendencias_4toA:1.0.0 .
+      run: docker build -t ghcr.io/marlon1007/tendencias_4toa:1.0.0 .
 
       # 6. Iniciar sesión en GitHub - se debe crear la variable o secret GHCR_PATH
     - name: Log in to GitHub Container Registry
