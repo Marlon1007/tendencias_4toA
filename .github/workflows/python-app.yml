@@ -42,4 +42,4 @@ jobs:
 
       # 7. Publicar la imagen
     - name: Push Docker image
-      run: docker push ghcr.io/Marlon1007/tendencias_4toA:1.0.0
+      run: docker push ghcr.io/marlon1007/tendencias_4toa:1.0.0
